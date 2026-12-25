@@ -1,0 +1,4 @@
+/* Mirrors loading-attribute-polyfill@2/dist/loading-attribute-polyfill.min.css (ArvanCloud snapshot omits it). */
+img[data-lazy-src] {
+  will-change: contents;
+}

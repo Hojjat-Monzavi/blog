@@ -1,57 +1,50 @@
-# Resource Hints
+# Resource Hints (ArvanCloud Iran CDN mirror)
 resource_hints:
-  - url: https://fonts.googleapis.com
-    links:
-      - rel: preconnect
-      - rel: dns-prefetch
-  - url: https://fonts.gstatic.com
-    links:
-      - rel: preconnect
-        opts: [crossorigin]
-      - rel: dns-prefetch
-  - url: https://cdn.jsdelivr.net
+  - url: https://lib.arvancloud.ir
     links:
       - rel: preconnect
       - rel: dns-prefetch
 
-# Web Fonts
-webfonts: https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Source+Sans+Pro:wght@400;600;700;900&display=swap
+# Web Fonts: Lato font binaries come from ArvanCloud; the @font-face shim is self-hosted
+# because ArvanCloud serves the package CSS with a non-CSS MIME type. Persian text uses Nahid.
+webfonts: /assets/css/lato-arvan.css
 
-# Libraries
+# Libraries (all served from the ArvanCloud Iran CDN mirror)
 
 bootstrap:
-  css: https://cdn.jsdelivr.net/npm/bootstrap@5/dist/css/bootstrap.rtl.min.css
+  css: https://lib.arvancloud.ir/bootstrap/5.3.0/css/bootstrap.rtl.min.css
 
 toc:
-  css: https://cdn.jsdelivr.net/npm/tocbot@4/dist/tocbot.min.css
-  js: https://cdn.jsdelivr.net/npm/tocbot@4/dist/tocbot.min.js
+  css: https://lib.arvancloud.ir/tocbot/4.20.1/tocbot.min.css
+  js: https://lib.arvancloud.ir/tocbot/4.20.1/tocbot.min.js
 
 fontawesome:
-  css: https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css
+  css: https://lib.arvancloud.ir/font-awesome/6.4.2/css/all.min.css
 
 search:
-  js: https://cdn.jsdelivr.net/npm/simple-jekyll-search@1/dest/simple-jekyll-search.min.js
+  js: https://lib.arvancloud.ir/simple-jekyll-search/1.9.2/simple-jekyll-search.min.js
 
 mermaid:
-  js: https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js
+  js: https://lib.arvancloud.ir/mermaid/10.4.0/mermaid.min.js
 
 dayjs:
   js:
-    common: https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js
-    locale: https://cdn.jsdelivr.net/npm/dayjs@1/locale/:LOCALE.js
-    relativeTime: https://cdn.jsdelivr.net/npm/dayjs@1/plugin/relativeTime.js
-    localizedFormat: https://cdn.jsdelivr.net/npm/dayjs@1/plugin/localizedFormat.js
+    common: https://lib.arvancloud.ir/dayjs/1.11.7/dayjs.min.js
+    locale: https://lib.arvancloud.ir/dayjs/1.11.7/locale/:LOCALE.js
+    relativeTime: https://lib.arvancloud.ir/dayjs/1.11.7/plugin/relativeTime.js
+    localizedFormat: https://lib.arvancloud.ir/dayjs/1.11.7/plugin/localizedFormat.js
 
 glightbox:
-  css: https://cdn.jsdelivr.net/npm/glightbox@3/dist/css/glightbox.min.css
-  js: https://cdn.jsdelivr.net/npm/glightbox@3/dist/js/glightbox.min.js
+  css: https://lib.arvancloud.ir/glightbox/3.2.0/css/glightbox.min.css
+  js: https://lib.arvancloud.ir/glightbox/3.2.0/js/glightbox.min.js
 
 lazy-polyfill:
-  css: https://cdn.jsdelivr.net/npm/loading-attribute-polyfill@2/dist/loading-attribute-polyfill.min.css
-  js: https://cdn.jsdelivr.net/npm/loading-attribute-polyfill@2/dist/loading-attribute-polyfill.umd.min.js
+  # ArvanCloud's snapshot of this package has no stylesheet; the rule is tiny, so it is self-hosted.
+  css: /assets/css/loading-attribute-polyfill.css
+  js: https://lib.arvancloud.ir/loading-attribute-polyfill/2.0.0-beta.0/loading-attribute-polyfill.min.js
 
 clipboard:
-  js: https://cdn.jsdelivr.net/npm/clipboard@2/dist/clipboard.min.js
+  js: https://lib.arvancloud.ir/clipboard.js/2.0.11/clipboard.min.js
 
 mathjax:
-  js: https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js
+  js: https://lib.arvancloud.ir/mathjax/3.2.2/es5/tex-mml-chtml.js
