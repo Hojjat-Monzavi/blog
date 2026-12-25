@@ -22,7 +22,9 @@ fontawesome:
   css: https://lib.arvancloud.ir/font-awesome/6.4.2/css/all.min.css
 
 search:
-  js: https://lib.arvancloud.ir/simple-jekyll-search/1.9.2/simple-jekyll-search.min.js
+  # ArvanCloud serves this file as binary/octet-stream, which Edge can block for
+  # cross-origin scripts; tiny (4 KB) file, so it is self-hosted with JS MIME.
+  js: /assets/js/vendor/simple-jekyll-search.min.js
 
 mermaid:
   js: https://lib.arvancloud.ir/mermaid/10.4.0/mermaid.min.js
@@ -39,9 +41,10 @@ glightbox:
   js: https://lib.arvancloud.ir/glightbox/3.2.0/js/glightbox.min.js
 
 lazy-polyfill:
-  # ArvanCloud's snapshot of this package has no stylesheet; the rule is tiny, so it is self-hosted.
+  # ArvanCloud's snapshot of this package has no stylesheet and serves the JS as
+  # binary/octet-stream, so both tiny files (2.5 KB JS) are self-hosted.
   css: /assets/css/loading-attribute-polyfill.css
-  js: https://lib.arvancloud.ir/loading-attribute-polyfill/2.0.0-beta.0/loading-attribute-polyfill.min.js
+  js: /assets/js/vendor/loading-attribute-polyfill.min.js
 
 clipboard:
   js: https://lib.arvancloud.ir/clipboard.js/2.0.11/clipboard.min.js
