@@ -56,6 +56,12 @@ jobs:
             \-\-disable-external \
             \-\-ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"
 
+      - name: Check ArvanCloud CDN assets
+        timeout-minutes: 10
+        run: |
+          python3 scripts/check_cdn_assets.py \
+            --site-dir "_site${{ steps.pages.outputs.base_path }}"
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v5
         with:
