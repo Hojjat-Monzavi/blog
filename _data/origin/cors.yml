@@ -24,7 +24,7 @@ fontawesome:
 search:
   # ArvanCloud serves this file as binary/octet-stream, which Edge can block for
   # cross-origin scripts; tiny (4 KB) file, so it is self-hosted with JS MIME.
-  js: /assets/js/vendor/simple-jekyll-search.min.js
+  js: /assets/js/local/simple-jekyll-search.min.js
 
 mermaid:
   js: https://lib.arvancloud.ir/mermaid/10.4.0/mermaid.min.js
@@ -44,7 +44,7 @@ lazy-polyfill:
   # ArvanCloud's snapshot of this package has no stylesheet and serves the JS as
   # binary/octet-stream, so both tiny files (2.5 KB JS) are self-hosted.
   css: /assets/css/loading-attribute-polyfill.css
-  js: /assets/js/vendor/loading-attribute-polyfill.min.js
+  js: /assets/js/local/loading-attribute-polyfill.min.js
 
 clipboard:
   js: https://lib.arvancloud.ir/clipboard.js/2.0.11/clipboard.min.js
