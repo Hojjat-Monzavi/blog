@@ -14,13 +14,12 @@ timezone: Asia/Tehran
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: دفترچه دیث‌نوت # the main title
+title: مد اینورس # the main title
 
-tagline: یادداشت‌های روماتولوژی و پاتولوژی # it will display as the subtitle
+tagline: همه چیز برای همه کس و هیچکس # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  دفترچه‌ای فارسی از یادداشت‌های درسی روماتولوژی و پاتولوژی؛
-  ساخته‌شده با جیکیل و قالب Chirpy.
+  وبلاگ شخصی حجت منزوی
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -29,19 +28,19 @@ url: "https://hojjat-monzavi.github.io"
 github:
   username: Hojjat-Monzavi # change to your GitHub username
 
-twitter:
-  username: twitter_username # change to your Twitter username
+#twitter:
+#  username: twitter_username # change to your Twitter username
 
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: نویسنده
-  email: example@domain.com # change to your email address
+  name: حجت منزوی
+  email: hojjatmonzavi1@gmail.com # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/username # change to your GitHub homepage
+    # - https://twitter.com/username # change to your Twitter homepage
+    - https://github.com/hojjat-monzavi # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
@@ -90,7 +89,7 @@ pageviews:
 #     light — Use the light color scheme
 #     dark — Use the dark color scheme
 #
-theme_mode: # [light | dark]
+theme_mode: 
 
 # The CDN endpoint for media resources.
 # Notice that once it is assigned, the CDN url
