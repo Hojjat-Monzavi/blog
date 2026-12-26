@@ -6,7 +6,7 @@ resource_hints:
       - rel: dns-prefetch
 
 # Web Fonts: Lato font binaries come from ArvanCloud; the @font-face shim is self-hosted
-# because ArvanCloud serves the package CSS with a non-CSS MIME type. Persian text uses Nahid.
+# because ArvanCloud serves the package CSS with a non-CSS MIME type. Persian text uses Vazirmatn.
 webfonts: /assets/css/lato-arvan.css
 
 # Libraries (all served from the ArvanCloud Iran CDN mirror)

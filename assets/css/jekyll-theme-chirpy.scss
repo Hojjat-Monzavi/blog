@@ -13,16 +13,15 @@
 ';
 
 /* ==========================================================================
-   Customizations: Nahid font + RTL layout
+   Customizations: Vazirmatn font + RTL layout
    ========================================================================== */
 
-/* ---------- Nahid (Persian) web font ---------- */
+/* ---------- Vazirmatn (Persian) web font via ArvanCloud mirror ---------- */
 
 @font-face {
-  font-family: 'Nahid';
-  src:
-    url('../fonts/nahid/Nahid.woff2') format('woff2'),
-    url('../fonts/nahid/Nahid.woff') format('woff');
+  font-family: 'Vazirmatn';
+  src: url('https://lib.arvancloud.ir/vazir-font/33.003/fonts/webfonts/Vazirmatn%5Bwght%5D.woff2')
+    format('woff2');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -58,7 +57,7 @@ h6,
 input,
 textarea,
 select {
-  font-family: 'Nahid', 'Vazirmatn', Tahoma, sans-serif !important;
+  font-family: 'Vazirmatn', Tahoma, sans-serif !important;
 }
 
 /* Persian headlines need a little more vertical room for dots and marks */
